@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-10-29T07:15:44.167Z",
+  "generatedAt": "2026-11-27T07:05:43.276Z",
   "repo": {
-    "connectorId": 14,
+    "connectorId": 18,
     "repoSlug": "nitik89/Education-Template",
     "baseBranch": "main"
   },
   "team": {
     "assetId": 1,
     "displayId": "TM-1",
-    "name": "My Team"
+    "name": "RepoDeleted"
   },
   "tree": [
     {
@@ -19,76 +19,31 @@
       "kind": "folder",
       "children": [
         {
-          "assetId": 367,
-          "displayId": "FD-33",
-          "name": "Basic Arithmetic and Result Display",
+          "assetId": 396,
+          "displayId": "FD-37",
+          "name": "GitHub Review Webhook Handling",
           "kind": "folder",
           "children": [
             {
-              "assetId": 368,
-              "displayId": "TC-74",
-              "name": "Apply consistent rounding to calculated results",
+              "assetId": 397,
+              "displayId": "TC-99",
+              "name": "Accept opened pull request webhook",
               "kind": "test-case",
-              "repoPath": "New folder/Basic Arithmetic and Result Display/TC-74-Apply-consistent-rounding-to-calculated-results.spec.ts"
-            },
-            {
-              "assetId": 370,
-              "displayId": "TC-76",
-              "name": "Apply consistent rounding to calculated results",
-              "kind": "test-case",
-              "repoPath": "New folder/Basic Arithmetic and Result Display/TC-76-Apply-consistent-rounding-to-calculated-results.spec.ts"
+              "repoPath": "New folder/GitHub Review Webhook Handling/TC-99-Accept-opened-pull-request-webhook.spec.ts"
             }
           ]
         }
       ]
-    },
-    {
-      "assetId": 172,
-      "displayId": "TC-60",
-      "name": "New test case",
-      "kind": "test-case",
-      "repoPath": "TC-60-New-test-case.spec.ts"
-    },
-    {
-      "assetId": 18,
-      "displayId": "TC-9",
-      "name": "New test case",
-      "kind": "test-case",
-      "repoPath": "TC-9-New-test-case.spec.ts"
     }
   ],
   "files": [
     {
-      "assetId": 368,
+      "assetId": 397,
       "assetKind": "test-case",
-      "displayId": "TC-74",
-      "name": "Apply consistent rounding to calculated results",
-      "repoPath": "New folder/Basic Arithmetic and Result Display/TC-74-Apply-consistent-rounding-to-calculated-results.spec.ts",
-      "parentAssetId": 367
-    },
-    {
-      "assetId": 370,
-      "assetKind": "test-case",
-      "displayId": "TC-76",
-      "name": "Apply consistent rounding to calculated results",
-      "repoPath": "New folder/Basic Arithmetic and Result Display/TC-76-Apply-consistent-rounding-to-calculated-results.spec.ts",
-      "parentAssetId": 367
-    },
-    {
-      "assetId": 172,
-      "assetKind": "test-case",
-      "displayId": "TC-60",
-      "name": "New test case",
-      "repoPath": "TC-60-New-test-case.spec.ts",
-      "parentAssetId": 1
-    },
-    {
-      "assetId": 18,
-      "assetKind": "test-case",
-      "displayId": "TC-9",
-      "name": "New test case",
-      "repoPath": "TC-9-New-test-case.spec.ts",
-      "parentAssetId": 1
+      "displayId": "TC-99",
+      "name": "Accept opened pull request webhook",
+      "repoPath": "New folder/GitHub Review Webhook Handling/TC-99-Accept-opened-pull-request-webhook.spec.ts",
+      "parentAssetId": 396
     }
   ]
 }
