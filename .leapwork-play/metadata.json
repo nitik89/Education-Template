@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-27T07:06:18.339Z",
+  "generatedAt": "2026-12-07T16:59:37.173Z",
   "repo": {
     "connectorId": 18,
     "repoSlug": "nitik89/Education-Template",
@@ -30,6 +30,13 @@
               "name": "Accept opened pull request webhook",
               "kind": "test-case",
               "repoPath": "New folder/GitHub Review Webhook Handling/TC-99-Accept-opened-pull-request-webhook.spec.ts"
+            },
+            {
+              "assetId": 398,
+              "displayId": "TC-100",
+              "name": "Accept synchronized pull request webhook",
+              "kind": "test-case",
+              "repoPath": "New folder/GitHub Review Webhook Handling/TC-100-Accept-synchronized-pull-request-webhook.spec.ts"
             }
           ]
         },
@@ -52,6 +59,14 @@
     }
   ],
   "files": [
+    {
+      "assetId": 398,
+      "assetKind": "test-case",
+      "displayId": "TC-100",
+      "name": "Accept synchronized pull request webhook",
+      "repoPath": "New folder/GitHub Review Webhook Handling/TC-100-Accept-synchronized-pull-request-webhook.spec.ts",
+      "parentAssetId": 396
+    },
     {
       "assetId": 397,
       "assetKind": "test-case",
